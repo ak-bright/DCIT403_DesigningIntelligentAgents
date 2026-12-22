@@ -1,0 +1,8 @@
+- The department office is Room 12 on the ground floor of the Computing Block.
+- The department office is open Monday to Friday, 9:00 am to 4:00 pm, and closes for lunch from 12:30 pm to 1:30 pm.
+- For course registration problems, see Ms. Adjoa Mensima in Room 14.
+- For transcripts and introductory letters, see Mr. Kojo Antwi-Bediako in Room 12.
+- Academic advising for first-year students is on Tuesdays and Thursdays, 10:00 am to 12:00 noon, in Room 20.
+- The computer lab is Room 5. It is open Monday to Saturday, 8:00 am to 8:00 pm.
+- To report a faulty lab computer, see the lab technician, Mr. Yaw Dartey, in Room 6.
+- The department's general email address is info@campus-dept.example.
