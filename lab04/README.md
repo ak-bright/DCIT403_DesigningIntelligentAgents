@@ -6,7 +6,7 @@
 
 Instructions are in the DCIT 403 Laboratory Manual (version 2), Lab 4.
 
-## Deliverables
+## Deliverables<!--  -->
 
 - `workflow.py` (LangGraph), `n8n_workflow.json`, `concept_check.md`
 - `skills/complaint-reply/` with `SKILL.md`, `references/`, `examples/` and `REFLECTION.md` (5 to 8 lines: where the skill helped, where it did not, known limitations)
